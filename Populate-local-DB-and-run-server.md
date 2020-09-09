@@ -1,0 +1,19 @@
+1. If the structure of the DB has changed and you need to reinstall it remove everything in the migrations folder apart from `init.py`
+2. Reinitialise a new DB
+```
+mv db.sqlite3 db.sqlite3.temp
+
+pipenv shell
+
+python manage.py makemigrations (only if the DB structure has changed)
+
+python manage.py migrate
+
+python manage.py initialisedb data/tissues_life_stages_combine_whole.csv data/1160_peak_cmpd_export.json data/1160_peak_int_export.json
+
+python manage.py collectstatic
+
+python manage.py runserver
+
+npm run dev
+```
