@@ -11,9 +11,9 @@ python manage.py migrate
 
 python reset_data.py (remove pickled data from a previous run)
 
-python manage.py initialisedb data/tissues_life_stages_combine_whole.csv data/1160_peak_cmpd_export.json data/1160_peak_int_export.json
+python manage.py initialisedb data/tissues_life_stages_no_whole.csv data/67_peak_cmpd_export.json data/67_peak_int_export.json
 
-python manage.py collectstatic
+python manage.py collectstatic (not needed if running on DEBUG mode)
 
 python manage.py runserver
 
