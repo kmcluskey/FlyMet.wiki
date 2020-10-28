@@ -5,6 +5,8 @@ mv db.sqlite3 db.sqlite3.temp
 
 pipenv shell
 
+pipenv install (if any packages have changed)
+
 python manage.py makemigrations (only if the DB structure has changed)
 
 python manage.py migrate
