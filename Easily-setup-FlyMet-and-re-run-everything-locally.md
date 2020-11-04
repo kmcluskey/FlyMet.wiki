@@ -4,9 +4,11 @@ Here we'd clone FlyMet into another folder called 'FlyMet-WIP'
 
 > cd FlyMet-WIP
 
-Install Python and nodejs dependencies
+Install Python and nodejs dependencies, build the bundles.
 
 > pipenv install
+
+> yarn
 
 > yarn run dev (then quit it)
 
