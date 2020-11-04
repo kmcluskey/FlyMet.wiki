@@ -23,3 +23,7 @@ Run the whole pipeline using the test data. Wait until it's done.
 
 > python reset_data.py && python manage.py migrate && python manage.py initialisedb data\tissues_life_stages_combine_whole_flymet3.csv data\1301_peak_cmpd_export.json data\1301_peak_int_export.json
 
+..on a Mac
+> python reset_data.py && python manage.py migrate && python manage.py initialisedb data/tissues_life_stages_combine_whole_flymet3.csv data/1301_peak_cmpd_export.json data/1301_peak_int_export.json
+
+
