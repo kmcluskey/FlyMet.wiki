@@ -6,4 +6,4 @@ $ python reset_data.py && python manage.py migrate && python manage.py initialis
 $ python manage.py runserver
 ```
 
-The test data used above for PyMT can be found here: https://github.com/kmcluskey/FlyMet/tree/omics_data_resource/data/peak_data
+The test data used above for PyMT can be found here: https://www.dropbox.com/sh/dtlfho02k9db0hh/AADyn2aP8mQeeZCQS7jcC_Pba?dl=0
