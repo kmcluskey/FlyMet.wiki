@@ -8,3 +8,4 @@ $ yarn install
 $ yarn run dev
 $ python manage.py runserver
 ```
+Note, that Node v16 might not work - I'm looking at Node v14
