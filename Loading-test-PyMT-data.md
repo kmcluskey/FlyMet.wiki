@@ -4,6 +4,7 @@ $ git checkout demo
 $ pipenv install
 $ pipenv shell
 $ python reset_data.py && python manage.py migrate && python manage.py initialisedb data/PyMT_metadata.csv data/1470_peak_cmpd_export.json data/1470_peak_int_export.json data/PyMT_config.json
+$ yarn install
 $ yarn run dev
 $ python manage.py runserver
 ```
