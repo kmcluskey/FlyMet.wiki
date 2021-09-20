@@ -6,6 +6,6 @@
 
 * Stop Neo4j  ./path/to/neo4j/bin/neo4j stop
 * Start Neo4j  ./path/to/neo4j/bin/neo4j start
-* Uncomment all  #cache.delete('ap_' + a_id) in multi_omics.py and rerun
+* Uncomment all  #cache.delete('ap_' + a_id) in multi_omics.py and rerun (put comments back afterwards)
 * Delete all django-cache as the gene-data is stored as a cache
 * Remember neoj4 passwords are stored in .bash_profile and you can log on to check files here: http://localhost:7474/browser/
