@@ -12,9 +12,9 @@ $ Move or rename current reactome.graph.db
 $ Move reactome.graph.db folder to /path/to/neo4j/data/databases/ 
    or here: ~/neo4j-community-3.5.14/data/databases
 ```
-Neoj4
+- Neoj4
 ```
- - Stop Neo4j  ./path/to/neo4j/bin/neo4j stop
+$ Stop Neo4j  ./path/to/neo4j/bin/neo4j stop
 $ Uncomment all  #cache.delete('ap_' + a_id) in multi_omics.py and rerun (put comments back afterwards)
 $ Delete all django-cache as the gene-data is stored as a cache
 $ Start Neo4j  ./path/to/neo4j/bin/neo4j start
