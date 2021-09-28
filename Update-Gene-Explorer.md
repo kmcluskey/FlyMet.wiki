@@ -1,6 +1,7 @@
 If FlyBase identifiers have been updated then the following two files should be updated to the latest version
 ```
 $ Update FlyAtlas2_Alltissues_Allgenes.csv and flyatlas_data.csv
+
 NB: https://flybase.org/convert/id can be use to check for valid identifiers.
 ```
 Update Reactome DB
