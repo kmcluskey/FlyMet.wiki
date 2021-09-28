@@ -1,7 +1,7 @@
 If FlyBase identifiers have been updated then the following two files should be updated to the latest version
 ```
 $ Update FlyAtlas2_Alltissues_Allgenes.csv and flyatlas_data.csv
-$ NB: https://flybase.org/convert/id can be use to check for valid identifiers.
+NB: https://flybase.org/convert/id can be use to check for valid identifiers.
 ```
 Update Reactome DB
 ```
@@ -9,7 +9,7 @@ $ Download the latest version of the reactome db: https://reactome.org/download/
 $ Extract the reactome.graph.db after downloading.
 $ Move or rename current reactome.graph.db
 $ Move reactome.graph.db folder to /path/to/neo4j/data/databases/ 
-  * or here: ~/neo4j-community-3.5.14/data/databases
+   or here: ~/neo4j-community-3.5.14/data/databases
 ```
 Neoj4
 ```
